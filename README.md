@@ -48,7 +48,7 @@ This project is built on a modern full-stack JavaScript environment (MERN-style 
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/SecByHasaan/lora-smart-agriculture-dashboard.git](https://github.com/SecByHasaan/lora-smart-agriculture-dashboard.git)
+    git clone https://github.com/SecByHasaan/lora-smart-agriculture-dashboard.git
     cd lora-smart-agriculture-dashboard
     ```
 
