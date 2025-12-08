@@ -73,4 +73,4 @@ cd lora-smart-agriculture-dashboard
 ```
 **2. Configure Serial Port**
 * Open `server.js` and locate the `SerialPort` configuration (~ line 38).
-* Crucially update the `path` value** (`'COM4'`) to match the port of your LoRa Gateway (e.g., `COM3`, `/dev/ttyUSB0` on Linux, etc).
+* Crucially update the `path` value (`'COM4'`) to match the port of your LoRa Gateway (e.g., `COM3`, `/dev/ttyUSB0` on Linux, etc).
